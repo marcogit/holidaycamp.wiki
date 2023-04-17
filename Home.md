@@ -4,7 +4,7 @@
 ## Recursos: 
 * Bootstrap 5.3.0 [link](https://getbootstrap.com/)
 * Sass [link](https://sass-lang.com/)
-* Swiper Js [link](https://swiperjs.com/)
+* Flickity [link](https://flickity.metafizzy.co/)
 * Tipografía: Outfit [link](https://fonts.google.com/specimen/Outfit) 
 * Date Picker [daterangepicker](https://www.daterangepicker.com/)
 
