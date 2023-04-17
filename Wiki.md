@@ -6,6 +6,7 @@
 * Sass [link](https://sass-lang.com/)
 * Swiper Js [link](https://swiperjs.com/)
 * Tipografía: Outfit [link](https://fonts.google.com/specimen/Outfit) 
+* Date Picker [daterangepicker](https://www.daterangepicker.com/)
 
 ## Listado de páginas:
 * **Home**. Index.html
